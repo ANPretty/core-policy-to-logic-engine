@@ -1,7 +1,9 @@
 # Policy-to-Logic Engine (Cotiviti Demonstration Submission)
 
 Submission by: **Arianna N. Pretty**
+
 University: **Liberty University**  
+
 Target Topic: **Topic 3 - Content Management in Health Care (Proactive Payment Integrity)**
 
 ## Live Prototype Link
