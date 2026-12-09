@@ -5,7 +5,7 @@ By: **Arianna Pretty**
 Focus: **Content Management in Health Care (Proactive Payment Integrity)**
 
 ## Live Prototype Link
-You can interact with the live, fully rendered user interface proof-of-concept directly in your browser here:
+You can interact with the live, fully rendered user interface prototype directly in your browser here:
 **[Interactive HITL Workspace](https://policy-to-logic-engine.vercel.app/)**
 
 ## Guide
